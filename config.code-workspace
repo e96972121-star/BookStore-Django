@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "config",
+			"path": "../../Downloads/config"
+		},
+		{
+			"name": "store",
+			"path": "../../Downloads/store"
+		},
+		{
+			"name": "templates",
+			"path": "../../Downloads/templates"
+		}
+	],
+	"settings": {}
+}

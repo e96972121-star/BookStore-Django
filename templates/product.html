@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ product.name }}</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background: #0066ff;
+            color: white;
+            padding: 15px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 30px auto;
+        }
+
+        .price {
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .btn {
+            background: #0066ff;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+<body>
+<header>
+    <h2>📚 BookStore</h2>
+</header>
+<div class="container">
+
+    <h1>{{ product.name }}</h1>
+
+    <p class="price">
+        Цена: {{ product.price }} руб.
+    </p>
+
+    <p>
+        {{ product.description }}
+    </p>
+
+    <br>
+
+    <a class="btn" href="/">
+        Назад в каталог
+    </a>
+
+</div>
+</body>
+</html>
